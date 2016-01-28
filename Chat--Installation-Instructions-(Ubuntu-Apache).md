@@ -101,3 +101,5 @@ Also redirect to old virtual host is added automatically too:
 RewriteEngine on
 RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,QSA,R=permanent]
 ```
+
+To configure the chat to make it work with Dolphin, follow instructions in Dolphin Chat+ module administration area.
