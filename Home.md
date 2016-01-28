@@ -1,1 +1,1 @@
-Welcome to the dolphin.pro wiki!
+Main Dolphin documentation page: https://www.boonex.com/trac/dolphin/wiki
