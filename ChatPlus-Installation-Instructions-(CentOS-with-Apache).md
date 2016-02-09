@@ -125,7 +125,7 @@ You'll need to setup a subdomain for the chat service, as Chat+ does not work on
 </VirtualHost>
 ```
 
-This will work, but lacks HTTPS support neeeded for Chrome. You can either install your own certificate, or use a free certificate from a service like Let's Encrypt. The `letsencrypt-auto` utility creates an entry like this:
+This will work, but lacks HTTPS support needed for Chrome. You can either install your own certificate, or use a free certificate from a service like Let's Encrypt. The `letsencrypt-auto` utility creates an entry like this:
 
 ```
 <VirtualHost *:443>
