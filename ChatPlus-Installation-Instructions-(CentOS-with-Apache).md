@@ -40,7 +40,7 @@ On CentOS 7, run this instead:
 # systemctl start mongod
 ```
 
-Chat+ requires a specific version of NodeJS to work. You can switch to the correct version easily with n. Run:
+Chat+ requires a specific version of NodeJS to work. You can switch to the correct version easily with `n`. Run:
 
 ```
 # npm install n -g
@@ -59,7 +59,7 @@ And extract:
 
 `# tar xvf latest.php`
 
-The download will extract to a bundle directory. You can optionalyl rename this to something more familiar, like chat.
+The download will extract to a bundle directory. You can optionally rename this to something more familiar, like chat.
 
 Now run these commands inside the programs/server directory:
 
