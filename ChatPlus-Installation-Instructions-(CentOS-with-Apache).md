@@ -6,13 +6,13 @@ Chat+ is based on RocketChat and shares much of the same requirements and setup.
 
 NodeJS, NPM, and GraphicsMagick are available on CentOS via the EPEL (Extra Packages for Enterprise Linux) repository. MongoDB maintains their own repository for CentOS 6 and 7.
 
-You can add the EPEL repository on most with:
+You can add the EPEL repository on most systems with:
 
 `# yum install epel-release`
 
 If not, follow the steps at [EPEL](https://fedoraproject.org/wiki/EPEL) for your version.
 
-To add the MongoDB repository for CentOS, create a /etc/yum.repos.d/mongodb-org-3.0.repo file with these contents:
+To add the MongoDB repository for CentOS, create a `/etc/yum.repos.d/mongodb-org-3.0.repo` file with these contents:
 
 ```
 [mongodb-org-3.0]
@@ -47,7 +47,7 @@ Chat+ requires a specific version of NodeJS to work. You can switch to the corre
 # n 0.10.40
 ```
 
-Now it's time to download the actual Chat+ package. First, switch to the directory where Chat+ will be installed to:
+Now it's time to download the actual Chat+ package. First, switch to the directory where Chat+ will be installed to (we'll use `/opt` for this tutorial):
 
 `# cd /opt`
 
@@ -59,9 +59,9 @@ And extract:
 
 `# tar xvf latest.php`
 
-The download will extract to a bundle directory. You can optionally rename this to something more familiar, like chat.
+The download will extract to a bundle directory. You can optionally rename this to something more familiar, like `chat`.
 
-Now run these commands inside the programs/server directory:
+Now run these commands inside the `programs/server` directory:
 
 ```
 # cd bundle/programs/server
@@ -74,7 +74,7 @@ Then head back into the main directory:
 
 You'll need to pass some information to configure and then start Chat+. To make this easier, we'll add them to a file.
 
-Create a run.sh file with these contents:
+Create a `run.sh` file with these contents:
 
 ```
 #!/bin/sh
