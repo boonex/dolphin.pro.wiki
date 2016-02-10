@@ -82,3 +82,37 @@ And comment out:
 ```
 
 or remove it entirely. Once done, save the changes. reCAPTCHA will no longer load on the contact form. To add it back later, revert the changes.
+
+For the password reset form, it's the same procedure as above. Edit the `forgot.php` file and look for (around line 67):
+
+```
+array(
+    'type' => 'captcha',
+    'name' => 'captcha',
+    'caption' => _t('_Enter Captcha'),
+    'required' => true,
+    'checker' => array(
+        'func' => 'captcha',
+        'error' => _t( '_Incorrect Captcha' ),
+    ),
+),
+```
+
+And comment out:
+
+```
+/*
+array(
+    'type' => 'captcha',
+    'name' => 'captcha',
+    'caption' => _t('_Enter Captcha'),
+    'required' => true,
+    'checker' => array(
+        'func' => 'captcha',
+        'error' => _t( '_Incorrect Captcha' ),
+    ),
+),
+*/
+```
+
+or remove it entirely. Then save the changes.
