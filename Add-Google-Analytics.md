@@ -76,3 +76,11 @@ Add the full tracking code directly below the `<bx_injection:injection_head />` 
 Save the file and clear Dolphin's cache from the Administration Panel => Tools => Cache.
 
 You may have more than one `_header.html` file from other installed templates, like in the included Evo template. Make sure these changes are made to all of them.
+
+**For Dolphin 7.3 and above**
+
+Things are much easier in Dolphin 7.3. Instead of editing files, simply head into the Administration Panel => Settings => Basic Settings and look for the "Injections" block:
+
+![Screen Shot 2016-02-10 at 5.54.20 PM.png](http://i.imgur.com/JBgt7lC.png)
+
+In the `<HEAD> Injection` section, enter the full tracking code in the field and click the blue "Save" button. That's it - Dolphin will take care of the rest and emebed the code in the header. No files to edit, no cache to clear.
