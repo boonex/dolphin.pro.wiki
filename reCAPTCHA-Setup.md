@@ -83,7 +83,7 @@ And comment out:
 
 or remove it entirely. Once done, save the changes. reCAPTCHA will no longer load on the contact form. To add it back later, revert the changes.
 
-For the password reset form, it's the same procedure as above. Edit the `forgot.php` file and look for (around line 67):
+For the password reset form, it's almost the same procedure as above. Edit the `forgot.php` file and look for (around line 67):
 
 ```
 array(
