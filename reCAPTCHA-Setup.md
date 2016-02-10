@@ -1,6 +1,6 @@
 Dolphin includes built-in support for reCAPTCHA to help keep bots and spammers at bay. While it won't keep all spam out, it can greatly reduce the number of registrations, and make site management easier.
 
-reCAPTCHA is enabled by default on new installs, but it won't work until it's setup - this means creating and adding an API key from Google. Until then, users can't join or use the contact form (see: Disabling reCAPTCHA - not recommended!).
+reCAPTCHA is enabled by default on new installs, but it won't work until it's setup - this means creating and adding an API key from Google. Until then, users can't join or use the contact form (see: [Disabling reCAPTCHA](#disabling-recaptcha) - not recommended!).
 
 First, we'll need to create an API key. This requires a Google account, as reCAPTCHA is a Google service. You can create an API key by logging onto: [https://www.google.com/recaptcha/intro/index.html](https://www.google.com/recaptcha/intro/index.html)
 
