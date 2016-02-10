@@ -51,7 +51,7 @@ You can disable reCAPTCHA on the join form from the Profile Fields Builder. Go t
 
 Removing reCAPTCHA from the contact form is a bit tricker - there's no option to remove it via a setting or the builders. You must edit the related code in the `contact.php` file and comment-out or remove it. Edit the file and look for (around line 107):
 
-```
+```php
 'captcha' => array(
     'type' => 'captcha',
     'caption' => _t('_Enter what you see'),
@@ -66,7 +66,7 @@ Removing reCAPTCHA from the contact form is a bit tricker - there's no option to
 
 And comment out:
 
-```
+```php
 /*
 'captcha' => array(
     'type' => 'captcha',
@@ -85,7 +85,7 @@ or remove it entirely. Once done, save the changes. reCAPTCHA will no longer loa
 
 For the password reset form, it's almost the same procedure as above. Edit the `forgot.php` file and look for (around line 67):
 
-```
+```php
 array(
     'type' => 'captcha',
     'name' => 'captcha',
@@ -100,7 +100,7 @@ array(
 
 And comment out:
 
-```
+```php
 /*
 array(
     'type' => 'captcha',
