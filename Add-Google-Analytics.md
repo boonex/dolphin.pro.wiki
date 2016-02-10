@@ -83,4 +83,4 @@ Things are much easier in Dolphin 7.3. Instead of editing files, simply head int
 
 ![Screen Shot 2016-02-10 at 5.54.20 PM.png](http://i.imgur.com/JBgt7lC.png)
 
-In the `<HEAD> Injection` section, enter the full tracking code in the field and click the blue "Save" button. That's it - Dolphin will take care of the rest and emebed the code in the header. No files to edit, no cache to clear.
+In the `<HEAD> Injection` section, enter the full tracking code in the field and click the blue "Save" button. That's it - Dolphin will take care of the rest and embed the code in the header. No files to edit, no cache to clear.
