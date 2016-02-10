@@ -28,3 +28,33 @@ Let's dive into the options available in the module. After installing, open from
 After making all adjustments to the above options, click the blue "Save" button. You should be all setup. To check if everything is correct, use the test form below the module options to send out a test email:
 
 ![Screen Shot 2016-02-10 at 12.33.37 AM.png](http://i.imgur.com/J1HeqiI.png)
+
+---
+
+# Common Setups
+
+Here are some common setups for use with some popular email providers.
+
+**FastMail**
+
+* **SMTP Authentication:** Checked
+* **SMTP Username:** [email address]
+* **SMTP Password:** [password]
+* **SMTP Server:** mail.messagingengine.com
+* **SMTP Port Number:** `465`
+* **Secure Connection:** SSL
+* **Default Sender Address:** [email address]
+
+Note: Replace these with your real FastMail address and password. More information on connection settings is available [here](https://www.fastmail.com/help/technical/servernamesandports.html).
+
+**Gmail**
+
+* **SMTP Authentication:** Checked
+* **SMTP Username:** [email address]
+* **SMTP Password:** [password]
+* **SMTP Server:** smtp.gmail.com
+* **SMTP Port Number:** `587`
+* **Secure Connection:** TLS
+* **Default Sender Address:** [email address]
+
+Note: Replace these with your real Gmail address and password.
