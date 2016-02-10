@@ -57,4 +57,4 @@ Note: Replace these with your real FastMail address and password. More informati
 * **Secure Connection:** TLS
 * **Default Sender Address:** [email address]
 
-Note: Replace these with your real Gmail address and password.
+Note: Replace these with your real Gmail address and password. Google has limits on the amount of email that can be sent per day. More information is available [here](https://support.google.com/a/answer/166852?hl=en).
