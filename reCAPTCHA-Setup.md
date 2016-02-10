@@ -1,6 +1,6 @@
 Dolphin includes built-in support for reCAPTCHA to help keep bots and spammers at bay. While it won't keep all spam out, it can greatly reduce the number of registrations, and make site management easier.
 
-reCAPTCHA is enabled by default on new installs, but it won't work until it's setup - this means creating and adding an API key from Google. Until then, users can't join or use the contact form (see: [Disabling reCAPTCHA](#) - not recommended!).
+reCAPTCHA is enabled by default on new installs, but it won't work until it's setup - this means creating and adding an API key from Google. Until then, users can't join or use the contact form (see: Disabling reCAPTCHA - not recommended!).
 
 First, we'll need to create an API key. This requires a Google account, as reCAPTCHA is a Google service. You can create an API key by logging onto: [https://www.google.com/recaptcha/intro/index.html](https://www.google.com/recaptcha/intro/index.html)
 
@@ -40,3 +40,45 @@ Like so:
 ![Screen Shot 2016-02-09 at 10.40.48 PM.png](http://i.imgur.com/S8F0X0h.png)
 
 Now scroll down and click the blue "Save" button. That's it! reCAPTCHA is now setup on the site.
+
+---
+
+# Disabling reCAPTCHA
+
+**Note:** This is not recommended. reCAPTCHA can greatly reduce the number of bot and spam registrations on the site. Disabling it can lead to an uncontrollable flood that **is not fun**.
+
+You can disable reCAPTCHA on the join form from the Profile Fields Builder. Go to the Administration Panel => Builders => Profile Fields. You'll be on the join page by default. Look for the "CAPTCHA" item and drag it to the Inactive area of the Fields Builder. This will immediately disable the field and remove it from the form.
+
+Removing reCAPTCHA from the contact form is a bit tricker - there's no option to remove it via a setting or the builders. You must edit the related code in the `contact.php` file and comment-out or remove it. Edit the file and look for (around line 107):
+
+```
+'captcha' => array(
+    'type' => 'captcha',
+    'caption' => _t('_Enter what you see'),
+    'name' => 'securityImageValue',
+    'required' => true,
+    'checker' => array(
+        'func' => 'captcha',
+        'error' => _t( '_Incorrect Captcha' ),
+    ),
+),
+```
+
+And comment out:
+
+```
+/*
+'captcha' => array(
+    'type' => 'captcha',
+    'caption' => _t('_Enter what you see'),
+    'name' => 'securityImageValue',
+    'required' => true,
+    'checker' => array(
+        'func' => 'captcha',
+        'error' => _t( '_Incorrect Captcha' ),
+    ),
+),
+*/
+```
+
+or remove it entirely. Once done, save the changes. reCAPTCHA will no longer load on the contact form. To add it back later, revert the changes.
