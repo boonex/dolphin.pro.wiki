@@ -33,7 +33,7 @@ Now switch over to Dolphin and open the Administration Panel => Settings => Adva
 Enter in the two reCAPTCHA fields:
 
 * ReCAPTCHA Public Key: Your Site key
-* reCAPTCHA Private Key: Your Secret key
+* ReCAPTCHA Private Key: Your Secret key
 
 Like so:
 
