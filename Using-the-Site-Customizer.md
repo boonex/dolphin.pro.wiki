@@ -46,6 +46,6 @@ At the bottom of the customizer options are a row of buttons:
 
 # Add more to the Site Customizer
 
-The Site Customizer isn't limited to only those items to restyle. You can add almost every part of Dolphin to the customizer options.
+The Site Customizer isn't limited to only a few items to restyle. You can add almost every part of Dolphin to the customizer options.
 
 TODO: Write this.
