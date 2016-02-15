@@ -68,3 +68,32 @@ if(!isAdmin((int)$_COOKIE['memberID'])) {
 ```
 
 That's it. Loading the site while logged out (or logged in as a normal user) should redirect you to `maintenance.html`.
+
+## Mobile Apps
+
+The mobile apps don't really have a graceful way to handle maintenance mode like the desktop site, so for now we'll have to disable them. To do this, edit the `/xmlrpc/BxDolXMLRPCUtil.php` file and look for (around line 233):
+
+```php
+function checkLogin ($sUser, $sPwd)
+{
+```
+
+Add directly under the opening bracket (`{`) this bit of code:
+
+```php
+if(!isAdmin((int)$_COOKIE['memberID'])) {
+    exit;
+}
+```
+
+So that it looks like this:
+
+```php
+function checkLogin ($sUser, $sPwd)
+{
+    if(!isAdmin((int)$_COOKIE['memberID'])) {
+        exit;
+    }
+```
+
+This will cause a connection error if the user is not an admin. It's not possible to pass custom errors to the mobile apps, so for now this will have to do.
