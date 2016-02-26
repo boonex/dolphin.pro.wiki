@@ -47,6 +47,8 @@ To run as daemon, modify the last string to the following:
 node main.js 2>&1 >chat_plus.log &
 ```
 
+There are prepared scripts with above commands, so you can rename & modify them with your particular values: `example-init.sh`, `example-start.sh` and `example-stop.sh`.
+
 You can already open `http://your-domain.com:3000/` URL in the browser and see it working.
 
 But the problem is that custom port isn't looking nice and it lacks of https (without https audio and video isn't working in Chrome).
