@@ -101,6 +101,8 @@ It will take about a full minute or more in some cases for the Chat+ server to f
 
 `# tail -f chat_plus.log`
 
+There are prepared scripts with above commands, so you can rename & modify them with your particular values: `example-init.sh`, `example-start.sh` and `example-stop.sh`.
+
 Once the server has fully started, open `http://your-domain.com:3000/` in your browser to verify if the chat server is running (for the first initialization, it may take an additional minute or two to appear).
 
 You can stop here if all you wanted to do was run Chat+.
