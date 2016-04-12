@@ -8,7 +8,7 @@ Click the wand icon to load up a new block at the top of the page:
 
 ![Screen Shot 2016-02-12 at 7.47.16 PM.png](http://i.imgur.com/KTDkKZ7.png)
 
-Behold! The Site Customizer! All right, it doesn't look like much now, but that's before we dive into its options. By default, the Site Customizer loads the Themes overview, which shows installed Themes. You can save customizations as themes to select and load different looks instantly - for example, seasonal themes on the site. Since this is a new install, we don't have any themes at the moment.
+By default, the Site Customizer loads the Themes overview, which shows installed Themes. You can save customizations as themes to select and load different looks instantly - for example, seasonal themes on the site. Since this is a new install, we don't have any themes at the moment.
 
 In the top-right of the block, click Themes to revreal the menu:
 
