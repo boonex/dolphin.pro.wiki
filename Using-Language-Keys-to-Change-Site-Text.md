@@ -2,7 +2,7 @@ Dolphin features a powerful language system that makes it possible to translate 
 
 **What's a Language Key?**
 
-A Language Key is a kind of placeholder text, which allows a button, page, title, etc. to be shown in different languages based on the user's language settings. Most language keys look like this:
+A Language Key is a kind of placeholder text, which allows a button, page, title, etc. to be shown in different languages based on the user's language settings. Most Language Keys look like this:
 
 `_exampleLanguageKey`
 
@@ -14,7 +14,7 @@ Language Keys are managed with the rest of the language system, from the Admin P
 
 ![](http://i.imgur.com/LmMgrrN.png)
 
-For this tutorial, we'll focus on the first page ("Keys"). It only has a search box, which allows us to search for existing Language Keys. To search, enter the Language Key or display text you want to edit, and then check the Filter box. You should see some results if there were matches. Let's search for the "_copyright" Language Key to edit the footer's copyright text:
+For this tutorial, we'll focus on the first page ("Keys"). It only has a search box, which allows us to search for existing Language Keys. To search, enter the key or display text you want to edit, and then check the Filter box. You should see some results if there were matches. Let's search for the "_copyright" key to edit the footer's copyright text:
 
 ![](http://i.imgur.com/nr0J367.png)
 
