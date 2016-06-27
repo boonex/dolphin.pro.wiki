@@ -14,7 +14,7 @@ Language Keys are managed with the rest of the language system, from the Admin P
 
 ![](http://i.imgur.com/LmMgrrN.png)
 
-For this tutorial, we'll focus on the first page ("Keys"). It only has a search box, which allows us to search for existing Language Keys. To search, enter the key or display text you want to edit, and then check the Filter box. You should see some results if there were matches. Let's search for the "_copyright" key to edit the footer's copyright text:
+For this tutorial, we'll focus on the first page ("Keys"). It only has a search box, which allows us to search for existing Language Keys. To search, enter the key or display text you want to edit, and then tick the Apply box. You should see some results if there were matches. Let's search for the "_copyright" key to edit the footer's copyright text:
 
 ![](http://i.imgur.com/nr0J367.png)
 
