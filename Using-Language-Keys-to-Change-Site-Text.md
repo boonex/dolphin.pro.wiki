@@ -6,7 +6,7 @@ A Language Key is a kind of placeholder text, which allows a button, page, title
 
 `_exampleLanguageKey`
 
-When Dolphin sees this text, it checks the database for matching keys. When it finds one, it looks up the value for that user's language. So for example, User A will see the text on the site as "Example Language Key", while User B will see "Ключевые Примеру Язык". Almost all non-user-added text in Dolphin uses Language Keys.
+When Dolphin sees this text, it checks the database for matching keys. When it finds one, it looks up the value for that user's language. So for example, User A will see the text on the site as "Example Language Key", while User B will see "Языковой ключ, для примера". Almost all non-user-added text in Dolphin uses Language Keys.
 
 **Managing Language Keys**
 
