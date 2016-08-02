@@ -18,7 +18,7 @@ And click "Submit". A Client Key and Client Secret will be created, which are us
 
 ### 2. From Chat+
 
-Login to Chat+ with the admin account details (from the install), and click the username in the top-left corner to reveal the Account Menu. From the Account Menu, click Administration to access Chat+'s Admin Panel. Under Settings, click Accounts. Scroll down the list and look for "Dolphin", and expand it to reveal the Dolphin Connect settings. Set:
+Login to Chat+ with the admin account details (from the install), and click the username in the top-left corner to reveal the Account Menu. From the Account Menu, click Administration to access Chat+'s Admin Panel. Under Settings, click OAuth. Scroll down the list and look for "Dolphin", and expand it to reveal the Dolphin Connect settings. Set:
 
 * Dolphin URL: Enter the URL under the Information section of the OAuth2 module.
 * Dolphin Login: Check "True" to enable Dolphin Connect support
