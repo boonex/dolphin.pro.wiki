@@ -2,6 +2,8 @@ These are instructions for Ubuntu, we'll post tutorials for other systems later.
 
 Run the following commands under privileged user:
 
+NOTE: Servers running Plesk on Ubuntu should first add the NodeJS repo, and then install NodeJS from there. NPM is included with the package. Installing NPM from the default Ubuntu repos can sometimes cause package conflicts with Plesk packages. You should never proceed with the removal of Plesk packages.
+
 ```bash
 # system config
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
