@@ -15,7 +15,7 @@ sudo apt-get install npm mongodb-org curl graphicsmagick
 sudo npm install -g n
 
 # Meteor needs exactly this version of node to work.
-sudo n 0.10.40
+sudo n 4.5 # use 0.10.40 for older versions < 0.40.0
 ```
 
 Next commands can be run as regular user.
