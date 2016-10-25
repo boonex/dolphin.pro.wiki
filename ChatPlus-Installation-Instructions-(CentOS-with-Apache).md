@@ -44,7 +44,7 @@ Chat+ requires a specific version of NodeJS to work. You can switch to the corre
 
 ```
 # npm install n -g
-# n 0.10.40
+# n 4.5 # use 0.10.40 for older versions < 0.40.0
 ```
 
 Now it's time to download the actual Chat+ package. First, switch to the directory where Chat+ will be installed to (we'll use `/opt` for this tutorial):
