@@ -17,3 +17,7 @@ To upgrade your current Chat+ instance follow these steps:
 - Run new server by renaming & modifying `example-start.sh` script
 
 Upgrade of database should happen automatically and it should retain old chat data.
+
+---
+
+NOTE: when upgrading from 0.35.0 to 0.43.0 make sure to run `sudo n 4.5`
