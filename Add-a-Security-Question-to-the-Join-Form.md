@@ -14,9 +14,9 @@ Next, switch to the Advanced tab and fill in:
 - Mandatory: Checked
 - Minimum Value: 1
 - Maximum Value: 9
-- Check: `return strtolower($arg0) == ‘4’;`
+- Check: `return strtolower($arg0) == '4';`
 
-For a different answer, change the `4` in the Check field.
+For a different answer, change the '4' in the Check field.
 
 Next, switch to the Messages tab and fill in some error messages. Once done, save the field. You’re all set.
 
@@ -26,8 +26,8 @@ It’s recommended to test the join form to make sure there are no issues. In ca
 
 You can also ask questions that require a word for an answer. For example:
 - Caption: What color is the sky?
-- Check: `return strtolower($arg0) == ‘Blue’;`
+- Check: `return strtolower($arg0) == 'Blue';`
 
 Or:
 - Caption: Who’s the best T20 cricketer?
-- Check: `return strtolower($arg0) == ‘AB de Villiers’;`
+- Check: `return strtolower($arg0) == 'AB de Villiers';`
