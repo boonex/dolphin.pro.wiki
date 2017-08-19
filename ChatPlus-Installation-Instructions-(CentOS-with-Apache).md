@@ -53,7 +53,7 @@ Now it's time to download the actual Chat+ package. First, switch to the directo
 
 Next, download:
 
-`# wget http://ci.boonex.com/chat/latest.php`
+`# wget --content-disposition http://ci.boonex.com/chat/latest.php`
 
 And extract:
 
