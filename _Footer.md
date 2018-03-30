@@ -1,0 +1,1 @@
+So I have to say that all instructions to dolphin install are outdated and absolutely no longer true, here the documentation should be updated times. no wonder that many users do not want to use this program.
